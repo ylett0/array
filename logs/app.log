@@ -9,3 +9,25 @@
 2025-11-01 19:04:59 INFO  Main:42 - Добавлен массив: CustomArray{id=4, name='Array', array=[5, 10, 15]}
 2025-11-01 19:04:59 INFO  Main:43 - Статистика: Stats{sum=30, avg=10.0, min=5, max=15}
 2025-11-01 19:04:59 INFO  Main:48 - === Завершение работы ===
+2025-11-02 11:13:34 INFO  Main:21 - === Запуск программы ===
+2025-11-02 11:13:34 INFO  Main:42 - Добавлен массив: CustomArray{id=1, name='Array', array=[1, 2, 3]}
+2025-11-02 11:13:34 INFO  Main:43 - Статистика: Stats{sum=6, avg=2.0, min=1, max=3}
+2025-11-02 11:13:34 WARN  Main:33 - Некорректная строка: 1; 2; x3; 6..5; 77
+2025-11-02 11:13:34 INFO  Main:42 - Добавлен массив: CustomArray{id=2, name='Array', array=[4, 5, 6]}
+2025-11-02 11:13:34 INFO  Main:43 - Статистика: Stats{sum=15, avg=5.0, min=4, max=6}
+2025-11-02 11:13:34 INFO  Main:42 - Добавлен массив: CustomArray{id=3, name='Array', array=[10, 20, 30]}
+2025-11-02 11:13:34 INFO  Main:43 - Статистика: Stats{sum=60, avg=20.0, min=10, max=30}
+2025-11-02 11:13:34 INFO  Main:42 - Добавлен массив: CustomArray{id=4, name='Array', array=[5, 10, 15]}
+2025-11-02 11:13:34 INFO  Main:43 - Статистика: Stats{sum=30, avg=10.0, min=5, max=15}
+2025-11-02 11:13:34 INFO  Main:48 - === Завершение работы ===
+2025-11-03 19:39:51 INFO  Main:21 - === Запуск программы ===
+2025-11-03 19:39:51 INFO  Main:42 - Добавлен массив: CustomArray{id=1, name='Array', array=[1, 2, 3]}
+2025-11-03 19:39:51 INFO  Main:43 - Статистика: Stats{sum=6, avg=2.0, min=1, max=3}
+2025-11-03 19:39:51 WARN  Main:33 - Некорректная строка: 1; 2; x3; 6..5; 77
+2025-11-03 19:39:51 INFO  Main:42 - Добавлен массив: CustomArray{id=2, name='Array', array=[4, 5, 6]}
+2025-11-03 19:39:51 INFO  Main:43 - Статистика: Stats{sum=15, avg=5.0, min=4, max=6}
+2025-11-03 19:39:51 INFO  Main:42 - Добавлен массив: CustomArray{id=3, name='Array', array=[10, 20, 30]}
+2025-11-03 19:39:51 INFO  Main:43 - Статистика: Stats{sum=60, avg=20.0, min=10, max=30}
+2025-11-03 19:39:51 INFO  Main:42 - Добавлен массив: CustomArray{id=4, name='Array', array=[5, 10, 15]}
+2025-11-03 19:39:51 INFO  Main:43 - Статистика: Stats{sum=30, avg=10.0, min=5, max=15}
+2025-11-03 19:39:51 INFO  Main:48 - === Завершение работы ===
